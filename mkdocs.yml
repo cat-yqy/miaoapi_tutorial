@@ -45,7 +45,7 @@ nav:
       - Claude Code: guide/claude-code.md
       - OpenCode: guide/opencode.md
       - Grok Build: guide/grok-build.md
-      - 使用 GPT-Image-2 生成图片: guide/image-generation.md
+      - 使用 GPT-Image 生成图片: guide/image-generation.md
       - 常见报错与解决方法: guide/troubleshooting.md
   - Claude Code 指南:
       - Claude Code 功能全景: claude-code/overview.md

@@ -1,6 +1,6 @@
 # MiaoAPI 教程
 
-MiaoAPI 使用教程，覆盖 Codex CLI / App、Claude Code、OpenCode、Grok Build、GPT-Image-2 图片生成和常见报错处理，并附带完整的 Claude Code、OpenCode、Codex 功能指南和 Clash Verge Rev 网络配置指南。
+MiaoAPI 使用教程，覆盖 Codex CLI / App、Claude Code、OpenCode、Grok Build、GPT-Image 图片生成和常见报错处理，并附带完整的 Claude Code、OpenCode、Codex 功能指南和 Clash Verge Rev 网络配置指南。
 
 - 在线地址：<https://cat-yqy.github.io/miaoapi_tutorial/>
 - 源码仓库：<https://github.com/cat-yqy/miaoapi_tutorial>
@@ -13,7 +13,7 @@ MiaoAPI 使用教程，覆盖 Codex CLI / App、Claude Code、OpenCode、Grok Bu
 - Claude Code 接入
 - OpenCode 接入
 - Grok Build 接入
-- 使用 GPT-Image-2 生成图片
+- 使用 GPT-Image 生成图片（Images API）
 - 常见报错与解决方法
 - Claude Code 指南：功能全景、核心机制、日常使用、进阶能力、场景实战、最佳实践
 - OpenCode 指南：功能全景、核心机制、日常使用、进阶能力、场景实战、最佳实践
@@ -98,6 +98,7 @@ mkdocs serve
 │   │   ├── scenarios.md
 │   │   └── mesl.md
 │   ├── assets/miaoapi/          # 教程截图（WebP）
+│   ├── assets/scripts/          # 可下载脚本（miao_image.py）
 │   └── stylesheets/             # 自定义样式
 ├── mkdocs.yml                   # 站点与导航配置
 ├── requirements.txt             # Python 依赖

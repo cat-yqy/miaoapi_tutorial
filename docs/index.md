@@ -23,13 +23,13 @@ MiaoAPI 提供的 API 可在国内网络环境直接使用 Codex CLI、Codex App
 
     [:octicons-arrow-right-24: 查看配置](guide/configure.md)
 
--   :material-image-outline:{ .lg .middle } __GPT-Image-2 生图__
+-   :material-image-outline:{ .lg .middle } __GPT-Image 生图__
 
     ---
 
-    用 Python 调用图片生成接口，并保存生成结果。
+    用 Images API 调用 gpt-image-2 / 2.5 / 2.6，生成并保存 PNG。
 
-    [:octicons-arrow-right-24: 查看示例](guide/image-generation.md)
+    [:octicons-arrow-right-24: 查看教程](guide/image-generation.md)
 
 -   :material-console:{ .lg .middle } __OpenCode 配置__
 
